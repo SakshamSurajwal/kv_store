@@ -21,6 +21,7 @@ add_library(
     src/server/replica_client.cpp
     src/server/router.cpp
     src/server/tcp_client.cpp
+    src/server/consistent_hash.cpp
 )
 
 target_include_directories(
